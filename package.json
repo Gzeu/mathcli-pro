@@ -96,7 +96,7 @@
     "convert-units": "^2.3.4",
     "csv-parse": "^6.1.0",
     "figlet": "^1.9.3",
-    "inquirer": "^13.1.0",
+    "inquirer": "^16.0.3",
     "mathjs": "^15.0.0",
     "node-fetch": "^3.3.2",
     "rxjs": "^7.8.2"
