@@ -97,7 +97,7 @@
     "csv-parse": "^6.1.0",
     "figlet": "^1.9.3",
     "inquirer": "^13.1.0",
-    "mathjs": "^15.0.0",
+    "mathjs": "^15.3.0",
     "node-fetch": "^3.3.2",
     "rxjs": "^7.8.2"
   },
