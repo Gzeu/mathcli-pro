@@ -1,4 +1,4 @@
-import { test, expect, describe, afterEach } from '@jest/globals';
+import { jest,  test, expect, describe, afterEach } from '@jest/globals';
 import { plotChart } from '../commands/plotChart.js';
 
 // Mock console.log to avoid output during tests
